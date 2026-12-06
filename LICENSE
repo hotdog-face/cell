@@ -1,0 +1,25 @@
+CELL - freeware license
+
+Copyright (c) 2026 the CELL author. All rights reserved.
+
+CELL (the "Software") is provided in binary form only, free of charge.
+
+You MAY:
+  - use the Software, for free, for any personal or non-commercial purpose;
+  - copy and share the Software, as long as you share the complete, unmodified download (all files, this license
+    included) and charge nothing for it.
+
+You MAY NOT:
+  - reverse engineer, decompile, disassemble or otherwise try to obtain the source code of the Software;
+  - modify, adapt or create derivative works of the Software, or remove or alter any notice in it;
+  - sell, rent, lease or otherwise charge for the Software, or include it in a paid product or service.
+
+The fonts bundled with the Software (Unbounded and Space Grotesk) are not covered by this license: they remain under
+the SIL Open Font License 1.1 (see OFL.txt) and their own copyright holders. Third-party services the Software can
+download from (LaunchBox Games Database, libretro thumbnails) have their own terms, which you must follow. The
+Software contains no games, ROMs or console-maker artwork.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, INCLUDING DAMAGE
+TO DATA OR HARDWARE. USE ON YOUR OWN MiSTer AT YOUR OWN RISK.
