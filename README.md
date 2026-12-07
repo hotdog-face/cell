@@ -29,6 +29,7 @@ CELL is **free to use**. This is a binary-only download: there is no source code
 - **Sleep timer**, a screensaver, favourites, beaten/watched marks, **hide** anything you never want to see (nothing is
   deleted), a **shelf picker** and **letter jump** on long lists.
 - **Controller-aware button names**: A/B/X/Y on Nintendo-layout pads, Cross/Circle/Square/Triangle otherwise.
+- **Screen off when idle** (1.2): after 30 min unused the picture goes dark and the video signal stops; any button wakes it.
 - **Bluetooth pairing screen**, controller list and a scanlines / screen-margins settings page.
 
 ## Requirements
@@ -114,7 +115,7 @@ had to leave some out. Plex is not part of this download.
 | HOME (hold 3 s) | in a game: MiSTer's own OSD |
 
 Names follow the connected controller (PlayStation or Nintendo layout). Settings has scanlines, screen margins,
-controllers, pairing, library info, network, a sleep timer, hidden items and a restart.
+controllers, pairing, library info, network, a sleep timer, screen off (15/30/60/120 min or never), hidden items and a restart.
 
 ## Troubleshooting
 
