@@ -146,3 +146,7 @@ controllers, pairing, library info, network, a sleep timer, screen off (15/30/60
 - The Chrome Bubble look is an original design; no console-maker artwork or logos are used.
 
 See `LICENSE` for the terms of use of CELL itself.
+
+## Tip jar
+
+If it's useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/Y4G62AHO0A). It helps keep these projects going.
